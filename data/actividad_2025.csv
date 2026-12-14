@@ -1,0 +1,33 @@
+id,proyectos_2025,proyectos_tipo,sesiones_2025,calidad,fuente,nota
+neuquen-unicameral,730,exacto,34,alta,legislaturaneuquen.gob.ar ExpedienteLegisBusqueda + VT_DS.aspx,Proyectos por numeración; sesiones del período LIV (mar 2025-feb 2026)
+cordoba-unicameral,2990,exacto,31,alta,Datos abiertos RUTA-147-1.csv + HISTORICO-DE-SESIONES,Ley+Resolución+Declaración
+caba-unicameral,2854,exacto,11,alta,parlamentaria.legislatura.gob.ar buscador,Ley+Resolución+Declaración; 2 sesiones convocadas no realizadas
+salta-diputados,1350,estimado,35,media,diputadosalta.gob.ar info_legislativa + Asuntos Entrados,Proyectos estimados por rango de numeración x 75%
+mendoza-diputados,1324,exacto,44,alta,hcdmza.gob.ar/site/consulta + Diario de Sesiones,Ley+Resolución+Declaración
+rio-negro-unicameral,1627,exacto,10,alta,"web.legisrn.gov.ar/legislativa/proyectos (Clase=Proyecto, Año=2025) + /legislativa/sesiones","Incluye pedidos de informe y comunicaciones; 10 sesiones: 7 ordinarias (con apertura), 1 especial, 2 extraordinarias"
+tierra-del-fuego-unicameral,,sin dato,7,media,"buscar.legistdf.gob.ar (Diarios de Sesiones, carpeta 2025)",5 ordinarias + especial 9/12 + apertura; proyectos no se listan por año (sólo boletines en PDF)
+chubut-unicameral,517,exacto,26,alta,"larus.legislaturadelchubut.gob.ar (período 2025, por tipo) + versiones taquigráficas 2025","Ley 157, Resolución 268, Declaración 92; sesiones 1794 a 1819 (incluye extraordinarias, especiales e inaugural)"
+la-pampa-unicameral,686,expedientes,19,media,silpa.lapampa.gob.ar BusquedaRapida (Año=2025) + VersionesTaquigraficas (Año=2025),"686 expedientes de todo tipo (incluye notas y copias de decretos); el filtro por clasificación no funciona. 19 reuniones: 15 ordinarias, 2 especiales, 1 preparatoria, 1 extraordinaria"
+buenos-aires-diputados,3563,exacto,12,alta,"hcdiputados-ba.gov.ar proyectosNormativas (búsqueda general, período 153 = 2025-26, origen D) + Libros de sesión",Proyectos de origen Diputados del período 153 (año parlamentario 2025-26). Sesiones calendario 2025: 11 reuniones del período 153 (20/3 a 16/12) + extraordinaria 19/2 del período 152; sin contar la Asamblea Legislativa
+entre-rios-diputados,1023,exacto,34,alta,"hcder.gov.ar consultasExpedientes_Buscador (período 146, cámara origen Diputados) + archivosVersionesTaquigraficas","Período 146 = 15/2/2025 a 14/2/2026; todos los tipos (ley, resolución, declaración, comunicación, pedidos de informe). 34 reuniones en 2025: 19 ordinarias, 13 especiales, 2 de prórroga"
+entre-rios-senado,440,exacto,23,alta,senadoer.gob.ar/buscador-proyectos (posiciones por fecha de ingreso) + sesiones/taquigraficas período 146,"Proyectos con fecha 2025 en el buscador (todas las clases, incluye los venidos de Diputados y del PE). Sesiones calendario 2025: 19 ordinarias, 2 especiales, 1 prórroga y preparatoria; sin contar la Asamblea Legislativa"
+corrientes-diputados,,sin dato,22,media,hcdcorrientes.gov.ar versiones-taquigraficas 2025; trámite parlamentario sin fecha,"22 sesiones: 17 ordinarias (+1 sin numerar 17/9), 1 especial, 2 extraordinarias, preparatoria; sin contar 2 asambleas. El buscador de expedientes no muestra fecha ni lista 2025 (2026: expedientes 20455-20683)"
+jujuy-unicameral,650,estimado,11,media,legislaturajujuy.gov.ar busqueda-de-proyectos (Año 2025: 33 páginas de 20) + versiones-taquigraficas período 164,"Proyectos ≈650 (33 páginas de 20 filas, incluye PE). Sesiones: 11 ordinarias; hay carpetas de especiales, extraordinarias y preparatorias que no pude abrir (árbol del sitio), así que el total real es mayor"
+mendoza-senado,1441,expedientes,,media,senadomza.gov.ar/exptes/grid_a_expte (Año = 2025),1441 expedientes de todo tipo (incluye notas y retiros). Sesiones sin dato: la página Diario de Sesiones muestra el texto 'Aquí va un iframe' en lugar del contenido (13/12/2026)
+santa-fe-senado,867,expedientes,25,alta,"isilegweb.senadosantafe.gob.ar (Expedientes, iniciados 1/1-31/12/2025; Sesiones, año 2025)","867 expedientes de todo tipo (incluye notas). 25 sesiones: 11 ordinarias, 7 extraordinarias, 6 conjuntas, 1 preparatoria; sin contar 10 asambleas legislativas"
+chaco-unicameral,,sin dato,18,baja,legislaturachaco.gob.ar/registro-de-sesion,"Mínimo: la última sesión de 2025 es la Ordinaria N° 18 (3/12/2025); el buscador no filtra por año, faltan extraordinarias. Proyectos en SEGLEG (app.chaco.gob.ar) pendientes"
+santa-fe-diputados,,sin dato,20,alta,diputadossantafe.gov.ar/web/sesiones/diario (períodos 142 y 143),"20 sesiones en 2025 (5 de ene-abr del período 142, incluida la preparatoria; 15 de may-dic del período 143: 14 ordinarias y 1 especial). Proyectos: el sitio deriva a un sistema externo sin filtro por año"
+salta-senado,733,expedientes,39,media,senadosalta.gob.ar versiones-taquigraficas-2025; numeración 90- en Asuntos Entrados de Diputados,"Expedientes estimados por numeración: último /24 visto 90-33248, último /25 visto 90-33981 (≈733, mínimo). 39 fechas de sesión en 2025"
+buenos-aires-senado,,sin dato,,baja,senado-ba.gov.ar (13/12/2026),El buscador de proyectos (legislativa.senado-ba.gov.ar) exige reCAPTCHA y el sitio no publica un listado de sesiones; candidato a pedido de acceso a la información
+corrientes-senado,149,expedientes,14,media,senadoctes.gov.ar/vt.php,"14 sesiones con versión taquigráfica fechada en 2025. Expedientes ≈149 por numeración (último /24 visto 8177, último /25 8326)"
+la-rioja-unicameral,,sin dato,13,media,legislaturalarioja.gob.ar/ordenydiariosesion.php,13 sesiones del período 140 (12 ordinarias y la especial de asunción del 24/11); el sitio no tiene buscador de proyectos
+san-juan-unicameral,,sin dato,21,media,diputadossanjuan.gob.ar versiones taquigráficas año 2025,"21 versiones del año 2025: 15 ordinarias, 2 especiales, 3 extraordinarias y la preparatoria; sin buscador de proyectos"
+santa-cruz-unicameral,,sin dato,,baja,,Pendiente: el sitio no tiene buscador de proyectos; la página de sesiones no se relevó todavía
+catamarca-diputados,,sin dato,,baja,,"Pendiente: CEDOP busca leyes, no proyectos; las sesiones sólo aparecen como noticias"
+catamarca-senado,,sin dato,,baja,,Pendiente: proyectos sin buscador
+tucuman-unicameral,,sin dato,,baja,,Sin buscador de proyectos; sesiones sólo en video (verificación 9/12)
+formosa-unicameral,,sin dato,,baja,,El sitio sólo publica nómina y noticias (verificación 9/12)
+san-luis-diputados,,sin dato,,baja,,Sitio con error 500 el 9/12; pendiente de reintento
+san-luis-senado,,sin dato,,baja,,Sitio sin proyectos ni sesiones (verificación 9/12)
+misiones-unicameral,,sin dato,,baja,,Sitio no cargó el 9/12; pendiente de reintento
+santiago-del-estero-unicameral,,sin dato,,baja,,No se encontró sitio oficial

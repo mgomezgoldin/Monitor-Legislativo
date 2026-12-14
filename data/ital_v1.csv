@@ -1,0 +1,25 @@
+provincia,sistema,legisladores,poblacion,habitantes_por_legislador,T,camaras_T,sitios_no_verificados,TA,TA_estado,RD,A: T40/TA45/RD15,rk A: T40/TA45/RD15,B: T35/TA45/RD20,rk B: T35/TA45/RD20,anterior: T50/TA35/RD15,rk anterior: T50/TA35/RD15,sin densidad: T45/TA55,rk sin densidad: T45/TA55,rango_ranking
+Córdoba,Unicameral,70,3840905,54870,97.5,Unicameral 97.5,0,76.5,observado,29.7,77.9,1,74.5,1,80.0,1,86.0,1,1-1
+Salta,Bicameral,83,1441351,17366,86.2,Diputados 85.0; Senado 87.5,0,59.6,observado,70.4,71.9,2,71.1,2,74.5,2,71.6,3,2-3
+Neuquén,Unicameral,35,710814,20309,85.0,Unicameral 85.0,0,53.6,observado,64.9,67.9,5,66.8,3,71.0,5,67.7,6,3-6
+Mendoza,Bicameral,86,2043540,23762,92.5,Diputados 95.0; Senado 90.0,0,49.8,parcial,59.3,68.3,4,66.6,4,72.6,4,69.0,5,4-5
+Entre Ríos,Bicameral,51,1425578,27953,86.2,Diputados 90.0; Senado 82.5,0,54.9,observado,53.6,67.2,6,65.6,5,70.4,6,69.0,4,4-6
+CABA,Unicameral,60,3121707,52028,97.5,Unicameral 97.5,0,55.4,observado,31.6,68.7,3,65.4,6,72.9,3,74.3,2,2-6
+Río Negro,Unicameral,46,750768,16321,87.5,Unicameral 87.5,0,39.0,observado,72.6,63.4,7,62.7,7,68.3,7,60.8,7,7-7
+Chubut,Unicameral,27,592621,21949,85.0,Unicameral 85.0,0,40.7,observado,62.1,61.6,8,60.5,8,66.1,8,60.6,8,8-8
+La Pampa,Unicameral,30,361859,12062,72.5,Unicameral 72.5,0,27.4,observado,83.3,53.8,9,54.4,9,58.3,9,47.7,10,9-10
+Santa Fe,Bicameral,69,3544908,51375,73.8,Diputados 70.0; Senado 77.5,0,36.3,parcial,32.0,50.7,10,48.6,10,54.4,11,53.2,9,9-11
+Jujuy,Unicameral,48,811611,16909,80.0,Unicameral 80.0,0,13.5,observado,71.4,48.8,11,48.4,11,55.4,10,43.4,11,10-11
+Tierra del Fuego,Unicameral,15,185732,12382,82.5,Unicameral 82.5,0,0.0,parcial,82.4,45.4,13,45.4,12,53.6,12,37.1,16,12-16
+San Juan,Unicameral,36,822853,22857,70.0,Unicameral 70.0,0,18.9,parcial,60.7,45.6,12,45.1,13,50.7,13,41.9,12,12-13
+Corrientes,Bicameral,45,1212696,26949,73.8,Diputados 82.5; Senado 65.0,0,14.9,parcial,54.9,44.5,14,43.5,14,50.3,14,41.4,13,13-14
+La Rioja,Unicameral,36,383865,10663,62.5,Unicameral 62.5,0,8.1,parcial,87.7,41.8,15,43.1,15,47.2,15,32.6,17,15-17
+Catamarca,Bicameral,57,429562,7536,63.8,Diputados 55.0; Senado 72.5,0,0.0,imputado,100.0,40.5,16,42.3,16,46.9,16,28.7,18,16-18
+Chaco,Unicameral,32,1129606,35300,65.0,Unicameral 65.0,0,14.9,parcial,45.3,39.5,17,38.5,17,44.5,17,37.4,15,15-17
+Santa Cruz,Unicameral,24,337226,14051,55.0,Unicameral 55.0,0,0.0,imputado,77.9,33.7,19,34.8,18,39.2,19,24.8,19,18-19
+Buenos Aires,Bicameral,138,17523996,126985,63.8,Diputados 67.5; Senado 60.0,1,22.9,parcial,0.0,35.8,18,32.6,19,39.9,18,41.3,14,14-19
+San Luis,Bicameral,52,542069,10424,37.5,Diputados 45.0; Senado 30.0,1,0.0,imputado,88.5,28.3,20,30.8,20,32.0,20,16.9,20,20-20
+Tucumán,Unicameral,49,1731820,35343,30.0,Unicameral 30.0,0,0.0,imputado,45.3,18.8,21,19.6,21,21.8,21,13.5,21,21-21
+Formosa,Unicameral,30,607419,20247,17.5,Unicameral 17.5,0,0.0,imputado,65.0,16.8,22,19.1,22,18.5,22,7.9,22,22-22
+Santiago del Estero,Unicameral,40,1060906,26523,0.0,Unicameral 0.0,1,0.0,imputado,55.4,8.3,23,11.1,23,8.3,23,0.0,24,23-24
+Misiones,Unicameral,40,1278873,31972,0.0,Unicameral 0.0,1,0.0,imputado,48.8,7.3,24,9.8,24,7.3,24,0.0,23,23-24

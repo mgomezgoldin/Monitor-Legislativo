@@ -1,0 +1,33 @@
+camara_id,provincia,camara,sitio,estado_sitio,miembros,miembros_web,comisiones,bloques,proyectos,sesiones,leyes,presupuesto,datos_abiertos,nota
+rio-negro-unicameral,Río Negro,Unicameral,https://web.legisrn.gov.ar/legislativa/proyectos,ok,46,1,1,1,1,1,1,0.5,0,"Buscador de proyectos con filtros; Info contable sin presupuesto; planilla decía 45, Apolo 46"
+tierra-del-fuego-unicameral,Tierra del Fuego,Unicameral,https://www.legistdf.gob.ar/,ok,15,1,1,0,1,1,1,0.5,0,Archivo digital buscar.legistdf.gob.ar; InfoLey; contaduría
+santa-cruz-unicameral,Santa Cruz,Unicameral,https://diputadosdesantacruz.gob.ar/,ok,24,1,1,0,0.5,0.5,1,0,0,Proyectos sin buscador; página de sesiones existe (planilla: no funcionaba); SILEG
+chubut-unicameral,Chubut,Unicameral,https://legislaturadelchubut.gob.ar/,ok,27,1,1,0.5,1,1,1,0.5,0,Buscador larus; Digesto; Transparencia con informes de gestión
+neuquen-unicameral,Neuquén,Unicameral,https://www.legislaturaneuquen.gob.ar/,ok,35,1,1,0,1,1,1,0.5,1,Datos abiertos datos.legislaturaneuquen.gob.ar; 35 bancas (planilla 37)
+la-pampa-unicameral,La Pampa,Unicameral,https://legislatura.lapampa.gob.ar/,ok,30,1,0,0,1,1,1,0.5,0,Buscador SILPA (iframe) y VT funcionan hoy (planilla: no funcionaba); sin sección de comisiones visible
+buenos-aires-diputados,Buenos Aires,Diputados,https://www.hcdiputados-ba.gov.ar/index.php?page=proyectosNormativas,ok,92,1,1,0.5,1,0.5,1,0,0,"Buscador proyectos; libros de sesión; planilla 93, ley 92"
+buenos-aires-senado,Buenos Aires,Senado,https://www.senado-ba.gov.ar/,no_accesible,46,1,1,0,1,1,0,0,0,Sitio no cargó el 9/12/2026; se usan valores de planilla; re-verificar
+entre-rios-diputados,Entre Ríos,Diputados,https://www.hcder.gov.ar/,ok,34,1,1,0,1,1,1,1,0,Consulta expedientes; proyectos de presupuesto publicados; transparencia parlamentaria
+entre-rios-senado,Entre Ríos,Senado,https://www.senadoer.gob.ar/,ok,17,1,1,0,1,1,1,0.5,0,17 senadores (planilla 18); sección transparencia
+corrientes-diputados,Corrientes,Diputados,https://hcdcorrientes.gov.ar/sesiones/tratamiento-parlamentario/,ok,30,1,1,0,1,1,1,0.5,0,Tratamiento parlamentario con filtros; administración
+corrientes-senado,Corrientes,Senado,https://www.senadoctes.gov.ar/,ok,15,1,1,0,0.5,1,1,0,0,Trámite parlamentario sin buscador; DS y VT
+santa-fe-diputados,Santa Fe,Diputados,https://diputadossantafe.gov.ar/web/,ok,50,1,1,1,0.5,1,1,0,0,Expedientes en sistema externo; bloques
+santa-fe-senado,Santa Fe,Senado,https://www.senadosantafe.gob.ar/,ok,19,0.5,1,0,1,1,0.5,1,0,Funciona hoy (planilla: no funcionaba); ISILEG; sección presupuestos
+misiones-unicameral,Misiones,Unicameral,https://www.diputadosmisiones.gov.ar/,no_accesible,40,0,0,0,0,0,0,0,0,diputadosmisiones.gov.ar no cargó el 9/12/2026; re-verificar
+mendoza-diputados,Mendoza,Diputados,https://www.hcdmza.gob.ar/site/,ok,48,1,1,1,1,1,1,1,0,"48 diputados (planilla 46); 11 bloques; ejecución presupuestaria, viáticos"
+mendoza-senado,Mendoza,Senado,https://www.senadomendoza.gob.ar/,ok,38,1,1,0,1,1,1,1,0,Expediente electrónico; ley de presupuesto; información pública
+san-luis-diputados,San Luis,Diputados,https://diputados.sanluis.gob.ar/diputadosasp/index.asp,no_accesible,43,1,0,0,0,1,1,0,0,Error 500 el 9/12/2026; valores de planilla
+san-luis-senado,San Luis,Senado,https://senado.sanluis.gov.ar/,ok,9,1,1,0.5,0,0,0.5,0,0,Sitio activo (planilla: en construcción); sin proyectos ni sesiones
+cordoba-unicameral,Córdoba,Unicameral,https://legislaturacba.gob.ar/,ok,70,1,1,0.5,0.5,0.5,1,1,1,Portal de datos abiertos; Oficina Técnica de Presupuesto; GLD
+santiago-del-estero-unicameral,Santiago del Estero,Unicameral,,sin_sitio,40,0,0,0,0,0,0,0,0,No se encontró sitio oficial
+chaco-unicameral,Chaco,Unicameral,https://legislaturachaco.gob.ar/,ok,32,1,1,1,1,1,0,0,0,URL nueva legislaturachaco.gob.ar (la de planilla da 404); segleg
+formosa-unicameral,Formosa,Unicameral,https://www.legislaturaformosa.gov.ar/,ok,30,1,0,0,0,0,0.5,0,0,Solo nómina y noticias
+tucuman-unicameral,Tucumán,Unicameral,https://legislaturadetucuman.gob.ar/,ok,49,0.5,0,0,0,0.5,1,0,0,Digesto y consulta de leyes; sesiones online (video); sin proyectos
+san-juan-unicameral,San Juan,Unicameral,https://diputadossanjuan.gob.ar/,ok,36,1,1,0,0,1,1,1,0,Evolución y ejecución presupuestaria; digesto
+la-rioja-unicameral,La Rioja,Unicameral,https://legislaturalarioja.gob.ar/,ok,36,1,1,0,0,1,1,0.5,0,Orden y diario de sesión; digesto; acceso a info del gobierno provincial
+catamarca-diputados,Catamarca,Diputados,https://diputadoscatamarca.gob.ar/,ok,41,1,0,0,1,0.5,1,0,0,Buscador CEDOP; leyes abiertas
+catamarca-senado,Catamarca,Senado,https://senadodecatamarca.gob.ar/,ok,16,1,1,0,0.5,1,1,0.5,0,Proyectos sin buscador; transparencia parlamentaria
+salta-diputados,Salta,Diputados,https://www.diputadosalta.gob.ar/,ok,60,1,1,1,1,1,1,1,0,Búsqueda de expedientes; ejecuciones presupuestarias; remuneraciones
+salta-senado,Salta,Senado,https://senadosalta.gob.ar/,ok,23,1,1,1,1,1,0.5,1,0,Presupuesto y ejecución; DDJJ; planilla 22
+jujuy-unicameral,Jujuy,Unicameral,https://www.legislaturajujuy.gov.ar/,ok,48,1,1,1,1,1,1,0,0,Búsqueda de proyectos; planilla 46
+caba-unicameral,CABA,Unicameral,https://www.legislatura.gob.ar/,ok,60,1,1,1,1,1,1,1,1,Transparencia activa; datos abiertos; estadísticas parlamentarias
