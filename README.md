@@ -1,4 +1,4 @@
-# Monitor Legislativo Subnacional
+# Mapa Legislativo
 
 Indicadores de las 24 legislaturas provinciales argentinas y el **Índice de Transparencia y Actividad Legislativa (ITAL)**.
 
