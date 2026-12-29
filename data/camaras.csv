@@ -13,7 +13,7 @@ corrientes-diputados,Corrientes,Diputados,https://hcdcorrientes.gov.ar/sesiones/
 corrientes-senado,Corrientes,Senado,https://www.senadoctes.gov.ar/,ok,15,1,1,0,0.5,1,1,0,0,Trámite parlamentario sin buscador; DS y VT
 santa-fe-diputados,Santa Fe,Diputados,https://diputadossantafe.gov.ar/web/,ok,50,1,1,1,0.5,1,1,0,0,Expedientes en sistema externo; bloques
 santa-fe-senado,Santa Fe,Senado,https://www.senadosantafe.gob.ar/,ok,19,0.5,1,0,1,1,0.5,1,0,Funciona hoy (planilla: no funcionaba); ISILEG; sección presupuestos
-misiones-unicameral,Misiones,Unicameral,https://www.diputadosmisiones.gov.ar/,no_accesible,40,0,0,0,0,0,0,0,0,diputadosmisiones.gov.ar no cargó el 9/12/2026; re-verificar
+misiones-unicameral,Misiones,Unicameral,https://www.diputadosmisiones.gov.ar/,ok,40,1,0.5,0.5,1,1,1,0,0,"Re-verificado 29/12/2026: buscador de proyectos y leyes, BAE y Plan de Labor por sesión; sin presupuesto ni datos abiertos"
 mendoza-diputados,Mendoza,Diputados,https://www.hcdmza.gob.ar/site/,ok,48,1,1,1,1,1,1,1,0,"48 diputados (planilla 46); 11 bloques; ejecución presupuestaria, viáticos"
 mendoza-senado,Mendoza,Senado,https://www.senadomendoza.gob.ar/,ok,38,1,1,0,1,1,1,1,0,Expediente electrónico; ley de presupuesto; información pública
 san-luis-diputados,San Luis,Diputados,https://diputados.sanluis.gob.ar/diputadosasp/index.asp,no_accesible,43,1,0,0,0,1,1,0,0,Error 500 el 9/12/2026; valores de planilla
