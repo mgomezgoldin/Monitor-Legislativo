@@ -1,7 +1,7 @@
 id,provincia,camara,miembros,T,proyectos_por_legislador,sesiones_2025,TA,TA_estado
 rio-negro-unicameral,Río Negro,Unicameral,46,87.5,35.4,10,38.9,observado
 tierra-del-fuego-unicameral,Tierra del Fuego,Unicameral,15,82.5,,7,0.0,parcial
-santa-cruz-unicameral,Santa Cruz,Unicameral,24,55.0,,16,12.2,parcial
+santa-cruz-unicameral,Santa Cruz,Unicameral,24,55.0,31.6,16,42.4,observado
 chubut-unicameral,Chubut,Unicameral,27,85.0,19.1,26,40.6,observado
 neuquen-unicameral,Neuquén,Unicameral,35,85.0,20.9,34,53.5,observado
 la-pampa-unicameral,La Pampa,Unicameral,30,72.5,16.0,19,27.3,observado
@@ -26,7 +26,7 @@ tucuman-unicameral,Tucumán,Unicameral,49,60.0,22.2,17,32.3,observado
 san-juan-unicameral,San Juan,Unicameral,36,70.0,,21,18.9,parcial
 la-rioja-unicameral,La Rioja,Unicameral,36,62.5,,13,8.1,parcial
 catamarca-diputados,Catamarca,Diputados,41,55.0,12.5,21,25.7,observado
-catamarca-senado,Catamarca,Senado,16,72.5,,26,25.7,parcial
+catamarca-senado,Catamarca,Senado,16,72.5,22.6,26,44.8,observado
 salta-diputados,Salta,Diputados,60,85.0,22.5,35,56.9,observado
 salta-senado,Salta,Senado,23,87.5,22.3,39,62.1,observado
 jujuy-unicameral,Jujuy,Unicameral,48,80.0,13.5,11,13.5,observado
